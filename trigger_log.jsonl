@@ -1196,3 +1196,22 @@
 {"ticker": "SNDK", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +12.3% (close 90.07 -> 101.12)", "company": "Sandisk Corporation"}
 {"ticker": "WEC", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=110.80, 200-day=110.52", "company": "WEC Energy Group, Inc."}
 {"ticker": "YUM", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=152.65, 200-day=152.52", "company": "Yum! Brands, Inc."}
+{"ticker": "TSLA", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=381.62, 200-day=381.16", "company": "Tesla, Inc."}
+{"ticker": "PANW", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +14.2% (close 404.58 -> 461.91)", "company": "Palo Alto Networks, Inc."}
+{"ticker": "NET", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +13.2% (close 329.98 -> 373.65)", "company": "Cloudflare, Inc."}
+{"ticker": "CRWD", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +13.5% (close 239.25 -> 271.62)", "company": "CrowdStrike Holdings, Inc."}
+{"ticker": "NBIS", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +12.2% (close 102.32 -> 114.85)", "company": "NBIS"}
+{"ticker": "IONQ", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +20.3% (close 28.79 -> 34.64)", "company": "IonQ, Inc."}
+{"ticker": "RBRK", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +16.4% (close 102.01 -> 118.74)", "company": "RBRK"}
+{"ticker": "BIIB", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +18.7% (close 259.67 -> 308.25)", "company": "Biogen Inc."}
+{"ticker": "CCI", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=81.04, 200-day=80.92", "company": "Crown Castle Inc."}
+{"ticker": "DXCM", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move down -15.9% (close 85.09 -> 71.54)", "company": "DexCom, Inc."}
+{"ticker": "FFIV", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +18.1% (close 331.72 -> 391.90)", "company": "F5, Inc."}
+{"ticker": "FTNT", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +11.3% (close 147.84 -> 164.58)", "company": "Fortinet, Inc."}
+{"ticker": "HRL", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move down -11.6% (close 22.07 -> 19.51)", "company": "Hormel Foods Corporation"}
+{"ticker": "IR", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=80.33, 200-day=80.21", "company": "Ingersoll Rand Inc."}
+{"ticker": "MSTR", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "death cross: 50-day=128.24, 200-day=129.76", "company": "Strategy Inc"}
+{"ticker": "MSTR", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move down -15.5% (close 83.97 -> 70.96)", "company": "Strategy Inc"}
+{"ticker": "SNDK", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +12.3% (close 90.07 -> 101.12)", "company": "Sandisk Corporation"}
+{"ticker": "WEC", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=110.80, 200-day=110.52", "company": "WEC Energy Group, Inc."}
+{"ticker": "YUM", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=152.65, 200-day=152.52", "company": "Yum! Brands, Inc."}
