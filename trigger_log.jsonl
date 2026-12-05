@@ -1215,3 +1215,12 @@
 {"ticker": "SNDK", "date": "2026-12-03", "trigger_type": "price_swing", "detail": "Daily move up +12.3% (close 90.07 -> 101.12)", "company": "Sandisk Corporation"}
 {"ticker": "WEC", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=110.80, 200-day=110.52", "company": "WEC Energy Group, Inc."}
 {"ticker": "YUM", "date": "2026-12-03", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=152.65, 200-day=152.52", "company": "Yum! Brands, Inc."}
+{"ticker": "NBIS", "date": "2026-12-04", "trigger_type": "price_swing", "detail": "Daily move down -11.5% (close 114.85 -> 101.65)", "company": "NBIS"}
+{"ticker": "IONQ", "date": "2026-12-04", "trigger_type": "price_swing", "detail": "Daily move down -10.5% (close 34.64 -> 30.99)", "company": "IonQ, Inc."}
+{"ticker": "CRWV", "date": "2026-12-04", "trigger_type": "price_swing", "detail": "Daily move down -12.2% (close 54.62 -> 47.94)", "company": "CoreWeave, Inc."}
+{"ticker": "HOOD", "date": "2026-12-04", "trigger_type": "sma_cross", "detail": "death cross: 50-day=90.02, 200-day=90.57", "company": "Robinhood Markets, Inc."}
+{"ticker": "AOS", "date": "2026-12-04", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=61.72, 200-day=61.56", "company": "A. O. Smith Corporation"}
+{"ticker": "ARM", "date": "2026-12-04", "trigger_type": "price_swing", "detail": "Daily move down -10.2% (close 179.63 -> 161.39)", "company": "Arm Holdings plc"}
+{"ticker": "DUK", "date": "2026-12-04", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=123.49, 200-day=123.35", "company": "Duke Energy Corporation"}
+{"ticker": "GL", "date": "2026-12-04", "trigger_type": "sma_cross", "detail": "death cross: 50-day=161.00, 200-day=161.14", "company": "Globe Life Inc."}
+{"ticker": "OKLO", "date": "2026-12-04", "trigger_type": "price_swing", "detail": "Daily move down -13.0% (close 22.72 -> 19.76)", "company": "Oklo Inc."}
