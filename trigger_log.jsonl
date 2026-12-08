@@ -1224,3 +1224,9 @@
 {"ticker": "DUK", "date": "2026-12-04", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=123.49, 200-day=123.35", "company": "Duke Energy Corporation"}
 {"ticker": "GL", "date": "2026-12-04", "trigger_type": "sma_cross", "detail": "death cross: 50-day=161.00, 200-day=161.14", "company": "Globe Life Inc."}
 {"ticker": "OKLO", "date": "2026-12-04", "trigger_type": "price_swing", "detail": "Daily move down -13.0% (close 22.72 -> 19.76)", "company": "Oklo Inc."}
+{"ticker": "TSLA", "date": "2026-12-07", "trigger_type": "price_swing", "detail": "Daily move down -10.4% (close 410.65 -> 368.12)", "company": "Tesla, Inc."}
+{"ticker": "ORCL", "date": "2026-12-08", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-14 (4 business days away)", "company": "Oracle Corporation"}
+{"ticker": "SMCI", "date": "2026-12-07", "trigger_type": "sma_cross", "detail": "death cross: 50-day=31.89, 200-day=31.99", "company": "Super Micro Computer, Inc."}
+{"ticker": "AEE", "date": "2026-12-07", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=108.77, 200-day=108.54", "company": "Ameren Corporation"}
+{"ticker": "NDSN", "date": "2026-12-08", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-15 (5 business days away)", "company": "Nordson Corporation"}
+{"ticker": "SNDK", "date": "2026-12-07", "trigger_type": "price_swing", "detail": "Daily move down -11.4% (close 102.46 -> 90.83)", "company": "Sandisk Corporation"}
