@@ -1230,3 +1230,9 @@
 {"ticker": "AEE", "date": "2026-12-07", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=108.77, 200-day=108.54", "company": "Ameren Corporation"}
 {"ticker": "NDSN", "date": "2026-12-08", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-15 (5 business days away)", "company": "Nordson Corporation"}
 {"ticker": "SNDK", "date": "2026-12-07", "trigger_type": "price_swing", "detail": "Daily move down -11.4% (close 102.46 -> 90.83)", "company": "Sandisk Corporation"}
+{"ticker": "APP", "date": "2026-12-08", "trigger_type": "price_swing", "detail": "Daily move up +11.4% (close 389.04 -> 433.38)", "company": "AppLovin Corporation"}
+{"ticker": "ALAB", "date": "2026-12-08", "trigger_type": "sma_cross", "detail": "death cross: 50-day=259.88, 200-day=262.16", "company": "Astera Labs, Inc."}
+{"ticker": "CHTR", "date": "2026-12-08", "trigger_type": "price_swing", "detail": "Daily move up +11.5% (close 160.02 -> 178.39)", "company": "Charter Communications, Inc."}
+{"ticker": "JBL", "date": "2026-12-09", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-16 (5 business days away)", "company": "Jabil Inc."}
+{"ticker": "LEN", "date": "2026-12-09", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-16 (5 business days away)", "company": "Lennar Corporation"}
+{"ticker": "NXPI", "date": "2026-12-08", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=248.50, 200-day=248.47", "company": "NXP Semiconductors N.V."}
