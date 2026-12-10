@@ -1236,3 +1236,18 @@
 {"ticker": "JBL", "date": "2026-12-09", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-16 (5 business days away)", "company": "Jabil Inc."}
 {"ticker": "LEN", "date": "2026-12-09", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-16 (5 business days away)", "company": "Lennar Corporation"}
 {"ticker": "NXPI", "date": "2026-12-08", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=248.50, 200-day=248.47", "company": "NXP Semiconductors N.V."}
+{"ticker": "IBM", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=242.32, 200-day=241.63", "company": "International Business Machines Corporation"}
+{"ticker": "NKE", "date": "2026-12-10", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-17 (5 business days away)", "company": "NIKE, Inc."}
+{"ticker": "HD", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=326.42, 200-day=325.19", "company": "The Home Depot, Inc."}
+{"ticker": "ACN", "date": "2026-12-10", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-17 (5 business days away)", "company": "Accenture plc"}
+{"ticker": "CLX", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=96.30, 200-day=96.24", "company": "The Clorox Company"}
+{"ticker": "CTAS", "date": "2026-12-10", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-17 (5 business days away)", "company": "Cintas Corporation"}
+{"ticker": "FDS", "date": "2026-12-10", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-17 (5 business days away)", "company": "FactSet Research Systems Inc."}
+{"ticker": "GIS", "date": "2026-12-10", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-17 (5 business days away)", "company": "General Mills, Inc."}
+{"ticker": "MU", "date": "2026-12-09", "trigger_type": "price_swing", "detail": "Daily move up +11.1% (close 665.15 -> 739.08)", "company": "Micron Technology, Inc."}
+{"ticker": "MU", "date": "2026-12-10", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-17 (5 business days away)", "company": "Micron Technology, Inc."}
+{"ticker": "ORLY", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=90.12, 200-day=90.02", "company": "O'Reilly Automotive, Inc."}
+{"ticker": "OTIS", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=73.87, 200-day=73.86", "company": "Otis Worldwide Corporation"}
+{"ticker": "ROST", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "death cross: 50-day=225.37, 200-day=225.37", "company": "Ross Stores, Inc."}
+{"ticker": "RTX", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=194.01, 200-day=193.90", "company": "RTX Corporation"}
+{"ticker": "XEL", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=78.12, 200-day=77.95", "company": "Xcel Energy Inc."}
