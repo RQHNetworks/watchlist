@@ -1251,3 +1251,11 @@
 {"ticker": "ROST", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "death cross: 50-day=225.37, 200-day=225.37", "company": "Ross Stores, Inc."}
 {"ticker": "RTX", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=194.01, 200-day=193.90", "company": "RTX Corporation"}
 {"ticker": "XEL", "date": "2026-12-09", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=78.12, 200-day=77.95", "company": "Xcel Energy Inc."}
+{"ticker": "QCOM", "date": "2026-12-10", "trigger_type": "sma_cross", "detail": "death cross: 50-day=170.11, 200-day=170.33", "company": "QUALCOMM Incorporated"}
+{"ticker": "CCL", "date": "2026-12-11", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-18 (5 business days away)", "company": "Carnival Corporation Ltd."}
+{"ticker": "CIEN", "date": "2026-12-10", "trigger_type": "price_swing", "detail": "Daily move down -11.6% (close 264.25 -> 233.57)", "company": "Ciena Corporation"}
+{"ticker": "CMG", "date": "2026-12-10", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=33.82, 200-day=33.77", "company": "Chipotle Mexican Grill, Inc."}
+{"ticker": "DRI", "date": "2026-12-11", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-18 (5 business days away)", "company": "Darden Restaurants, Inc."}
+{"ticker": "GD", "date": "2026-12-10", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=354.22, 200-day=353.85", "company": "General Dynamics Corporation"}
+{"ticker": "TDY", "date": "2026-12-10", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=635.46, 200-day=634.71", "company": "Teledyne Technologies Incorporated"}
+{"ticker": "URI", "date": "2026-12-10", "trigger_type": "price_swing", "detail": "Daily move down -10.2% (close 1168.47 -> 1048.82)", "company": "United Rentals, Inc."}
