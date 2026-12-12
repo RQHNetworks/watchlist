@@ -1259,3 +1259,10 @@
 {"ticker": "GD", "date": "2026-12-10", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=354.22, 200-day=353.85", "company": "General Dynamics Corporation"}
 {"ticker": "TDY", "date": "2026-12-10", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=635.46, 200-day=634.71", "company": "Teledyne Technologies Incorporated"}
 {"ticker": "URI", "date": "2026-12-10", "trigger_type": "price_swing", "detail": "Daily move down -10.2% (close 1168.47 -> 1048.82)", "company": "United Rentals, Inc."}
+{"ticker": "EFX", "date": "2026-12-11", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=174.02, 200-day=173.48", "company": "Equifax Inc."}
+{"ticker": "LNT", "date": "2026-12-11", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=70.39, 200-day=70.33", "company": "Alliant Energy Corporation"}
+{"ticker": "MRVL", "date": "2026-12-11", "trigger_type": "sma_cross", "detail": "death cross: 50-day=191.28, 200-day=193.23", "company": "Marvell Technology, Inc."}
+{"ticker": "PHM", "date": "2026-12-11", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=123.22, 200-day=123.05", "company": "PulteGroup, Inc."}
+{"ticker": "SHOP", "date": "2026-12-11", "trigger_type": "price_swing", "detail": "Daily move up +10.3% (close 146.20 -> 161.28)", "company": "Shopify Inc."}
+{"ticker": "SO", "date": "2026-12-11", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=91.64, 200-day=91.54", "company": "The Southern Company"}
+{"ticker": "UAL", "date": "2026-12-11", "trigger_type": "price_swing", "detail": "Daily move up +10.8% (close 102.15 -> 113.19)", "company": "United Airlines Holdings, Inc."}
