@@ -1266,3 +1266,8 @@
 {"ticker": "SHOP", "date": "2026-12-11", "trigger_type": "price_swing", "detail": "Daily move up +10.3% (close 146.20 -> 161.28)", "company": "Shopify Inc."}
 {"ticker": "SO", "date": "2026-12-11", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=91.64, 200-day=91.54", "company": "The Southern Company"}
 {"ticker": "UAL", "date": "2026-12-11", "trigger_type": "price_swing", "detail": "Daily move up +10.8% (close 102.15 -> 113.19)", "company": "United Airlines Holdings, Inc."}
+{"ticker": "NOW", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "death cross: 50-day=111.59, 200-day=111.72", "company": "ServiceNow, Inc."}
+{"ticker": "DPZ", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=334.04, 200-day=332.88", "company": "Domino's Pizza, Inc."}
+{"ticker": "ES", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=68.56, 200-day=68.45", "company": "Eversource Energy"}
+{"ticker": "PAYX", "date": "2026-12-15", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-22 (5 business days away)", "company": "Paychex, Inc."}
+{"ticker": "VMRK", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=63.52, 200-day=63.43", "company": "Vivmark Residential"}
