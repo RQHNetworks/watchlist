@@ -1271,3 +1271,5 @@
 {"ticker": "ES", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=68.56, 200-day=68.45", "company": "Eversource Energy"}
 {"ticker": "PAYX", "date": "2026-12-15", "trigger_type": "earnings_countdown", "detail": "Earnings on 2026-12-22 (5 business days away)", "company": "Paychex, Inc."}
 {"ticker": "VMRK", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=63.52, 200-day=63.43", "company": "Vivmark Residential"}
+{"ticker": "TSCO", "date": "2026-12-14", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=35.36, 200-day=35.22", "company": "Tractor Supply Company"}
+{"ticker": "TSN", "date": "2026-12-14", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=58.62, 200-day=58.40", "company": "Tyson Foods, Inc."}
