@@ -1273,3 +1273,8 @@
 {"ticker": "VMRK", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=63.52, 200-day=63.43", "company": "Vivmark Residential"}
 {"ticker": "TSCO", "date": "2026-12-14", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=35.36, 200-day=35.22", "company": "Tractor Supply Company"}
 {"ticker": "TSN", "date": "2026-12-14", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=58.62, 200-day=58.40", "company": "Tyson Foods, Inc."}
+{"ticker": "NET", "date": "2026-12-15", "trigger_type": "price_swing", "detail": "Daily move up +10.3% (close 311.54 -> 343.54)", "company": "Cloudflare, Inc."}
+{"ticker": "NOW", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "death cross: 50-day=111.60, 200-day=111.72", "company": "ServiceNow, Inc."}
+{"ticker": "DPZ", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=332.22, 200-day=331.07", "company": "Domino's Pizza, Inc."}
+{"ticker": "ES", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=68.54, 200-day=68.44", "company": "Eversource Energy"}
+{"ticker": "VMRK", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=63.52, 200-day=63.43", "company": "AvalonBay Communities, Inc."}
