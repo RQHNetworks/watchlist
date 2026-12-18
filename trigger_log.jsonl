@@ -1278,3 +1278,20 @@
 {"ticker": "DPZ", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=332.22, 200-day=331.07", "company": "Domino's Pizza, Inc."}
 {"ticker": "ES", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=68.54, 200-day=68.44", "company": "Eversource Energy"}
 {"ticker": "VMRK", "date": "2026-12-15", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=63.52, 200-day=63.43", "company": "AvalonBay Communities, Inc."}
+{"ticker": "LDOS", "date": "2026-12-17", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=132.20, 200-day=132.18", "company": "Leidos Holdings, Inc."}
+{"ticker": "NVDA", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +11.8% (close 123.28 -> 137.77)", "company": "NVIDIA Corporation"}
+{"ticker": "AMD", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +11.6% (close 454.45 -> 507.18)", "company": "Advanced Micro Devices, Inc."}
+{"ticker": "SMCI", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +10.4% (close 23.04 -> 25.44)", "company": "Super Micro Computer, Inc."}
+{"ticker": "IONQ", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +10.3% (close 29.97 -> 33.05)", "company": "IonQ, Inc."}
+{"ticker": "HOOD", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +12.1% (close 64.60 -> 72.43)", "company": "Robinhood Markets, Inc."}
+{"ticker": "ALAB", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +14.7% (close 207.41 -> 237.81)", "company": "Astera Labs, Inc."}
+{"ticker": "ARM", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +12.8% (close 170.79 -> 192.60)", "company": "Arm Holdings plc"}
+{"ticker": "COHR", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +11.0% (close 258.98 -> 287.37)", "company": "Coherent Corp."}
+{"ticker": "FISV", "date": "2026-12-17", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=53.83, 200-day=53.77", "company": "Fiserv, Inc."}
+{"ticker": "LITE", "date": "2026-12-17", "trigger_type": "price_swing", "detail": "Daily move up +10.9% (close 630.44 -> 699.42)", "company": "Lumentum Holdings Inc."}
+{"ticker": "LOW", "date": "2026-12-17", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=216.84, 200-day=216.40", "company": "Lowe's Companies, Inc."}
+{"ticker": "SNDK", "date": "2026-12-16", "trigger_type": "price_swing", "detail": "Daily move up +11.9% (close 82.25 -> 92.01)", "company": "Sandisk Corporation"}
+{"ticker": "STX", "date": "2026-12-16", "trigger_type": "price_swing", "detail": "Daily move up +11.1% (close 510.69 -> 567.56)", "company": "Seagate Technology Holdings plc"}
+{"ticker": "STZ", "date": "2026-12-16", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=137.91, 200-day=137.53", "company": "Constellation Brands, Inc."}
+{"ticker": "WDC", "date": "2026-12-16", "trigger_type": "price_swing", "detail": "Daily move up +11.1% (close 313.16 -> 347.80)", "company": "Western Digital Corporation"}
+{"ticker": "WFC", "date": "2026-12-16", "trigger_type": "sma_cross", "detail": "death cross: 50-day=81.66, 200-day=81.72", "company": "Wells Fargo & Company"}
