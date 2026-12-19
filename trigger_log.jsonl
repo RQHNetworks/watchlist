@@ -1295,3 +1295,8 @@
 {"ticker": "STZ", "date": "2026-12-16", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=137.91, 200-day=137.53", "company": "Constellation Brands, Inc."}
 {"ticker": "WDC", "date": "2026-12-16", "trigger_type": "price_swing", "detail": "Daily move up +11.1% (close 313.16 -> 347.80)", "company": "Western Digital Corporation"}
 {"ticker": "WFC", "date": "2026-12-16", "trigger_type": "sma_cross", "detail": "death cross: 50-day=81.66, 200-day=81.72", "company": "Wells Fargo & Company"}
+{"ticker": "LUNR", "date": "2026-12-18", "trigger_type": "price_swing", "detail": "Daily move up +15.5% (close 9.37 -> 10.82)", "company": "Intuitive Machines, Inc."}
+{"ticker": "IONQ", "date": "2026-12-18", "trigger_type": "price_swing", "detail": "Daily move up +11.1% (close 33.05 -> 36.72)", "company": "IonQ, Inc."}
+{"ticker": "FDX", "date": "2026-12-18", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=308.23, 200-day=308.20", "company": "FedEx Corporation"}
+{"ticker": "VMC", "date": "2026-12-18", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=275.73, 200-day=275.33", "company": "Vulcan Materials Company"}
+{"ticker": "VZ", "date": "2026-12-18", "trigger_type": "sma_cross", "detail": "golden cross: 50-day=46.08, 200-day=46.08", "company": "Verizon Communications Inc."}
